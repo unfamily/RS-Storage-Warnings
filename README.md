@@ -15,3 +15,7 @@ You can ignore the warning once and continue into the grid, or close it and free
 ## Per-type toggles
 
 From any grid, use the warning triangle side button to enable or disable capacity warnings per resource type. Choices are saved per player.
+
+## License
+
+All code, documentation, and assets in this repository are licensed under the [MIT License](LICENSE.md).
